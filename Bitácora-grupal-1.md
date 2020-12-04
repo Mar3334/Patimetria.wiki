@@ -20,4 +20,4 @@
 ### Semana del 30 de Noviembre:
 
 * Tarea grupal por realizar: Empezar a entrenar una red neuronal utilizando el data-set creado anteriormente.
-_(Se puede agregar, eliminar o modificar tareas en base al avance que se realice esta semana)_
+_(Se pueden agregar, eliminar o modificar tareas en base al avance que se realice esta semana)_
