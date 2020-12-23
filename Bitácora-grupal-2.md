@@ -1,7 +1,7 @@
 # Bitácora Grupal 2 (grupo 3)
 **Integrantes:** Jeremy Solorza, Marcelo Valenzuela y José Vargas
 
-**Fecha de escritura:** 15 de Diciembre, 2020
+**Fecha de escritura:** 22 de Diciembre, 2020
 
 ## ¿Qué actividades hicimos?
 
@@ -17,10 +17,20 @@
 
 * Se intentó vincular este nuevo Colab al repositorio del grupo de GitHub, pero no se logró debido a un problema desconocido.
 
-## ¿Qué actividades haremos?
-
 ### Semana del 14 de Diciembre:
 
-* Seguir modificando el código actual para que la red detecte las características de los patos y los clasifique según estas. _**Actualmente el código presenta un error al ejecutarse.**_
+* Durante el día miércoles, se modificó el código para que activara el dataset del proyecto y cargará las imágenes.
 
-* Intentar vincular nuevamente el Google Colab al repositorio de Patimetría en GitHub.
+* Durante el día viernes un miembro del equipo docente nos explicó  conceptualmente como funciona el Triplet-Loss y nos trato de ayudar para modificar el código, sin embargo, debido a la manera en que este estaba configurado no se consiguió adaptar para que funcionara con el dataset de Patos, por lo que se decidió buscar un nuevo código.
+
+## ¿Qué actividades haremos?
+
+### Semana del 21 de Diciembre:
+
+* Se buscará un nuevo código que sea fácil de adaptar al dataset creado.
+
+* Una vez encontrado y probado dicho código, se vinculará al GitHub del grupo.
+
+* El equipo empezará con la redacción del informe final del proyecto.
+
+_**(Se puede agregar, eliminar o modificar tareas en base al avance que se realice esta semana)**_
